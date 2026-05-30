@@ -1,16 +1,19 @@
-## Hi there 👋
+# Joseph Isaak
 
-<!--
-**josephisaak/josephisaak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering Student at George Mason University
 
-Here are some ideas to get you started:
+## Interests
+- PCB Design
+- Signal Processing
+- Control Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+- KiCAD
+- AutoCAD
+- PSpice
+- MATLAB
+- Python
+- Raspberry Pi
+
+## Current Projects
+-LDR Darkness Sensing
